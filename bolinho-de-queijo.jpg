@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Forno Goiano</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="icon" href="../IMAGENS/logotipo-padaria.png" type="image/png">
+</head>
+<body class="home-page">
+    <header class="site-header">
+        <div class="container header-inner">
+            <div style="display:flex;align-items:center;gap:12px">
+                <img src="../IMAGENS/logotipo-padaria.png" alt="Logotipo" class="logo-small">
+                <div class="brand">Padaria Forno Goiano</div>
+            </div>
+            <nav class="nav">
+                <a href="../HTML/home.html" class="active">Início</a>
+                <a href="../PAGINAS/catálogo.html">Catálogo</a>
+                <a href="../PAGINAS/produto.html">Produtos</a>
+                <a href="../HTML/index.html">Entrar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <h1>Bem-vindo à Padaria Forno Goiano</h1>
+                    <p>Pães fresquinhos, bolos caseiros e o sabor tradicional de Goiás. Feito com carinho todos os dias.</p>
+                    <div class="hero-actions">
+                        <a class="btn primary" href="../PAGINAS/catálogo.html">Ver o catálogo</a>
+                        <a class="btn ghost" href="../PAGINAS/produto.html">Destaques</a>
+                    </div>
+                </div>
+                <div class="hero-media" aria-hidden="true">
+                    <img src="../IMAGENS/logotipo-principal.png" alt="Padaria Forno Goiano" class="hero-logo">
+                </div>
+            </div>
+        </section>
+
+        <section class="about container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Sobre nós</h2>
+                    <p>Desde 1998 a Padaria Forno Goiano nasce do amor pela culinária caseira: uma pequena fornada familiar que cresceu servindo vizinhos e hoje leva para toda a cidade receitas tradicionais com ingredientes locais. Nossa missão é manter o sabor da casa em cada fornada, unindo técnicas artesanais e atendimento acolhedor.</p>
+                    <p>Nossos pães são produzidos diariamente, e os bolos seguem receitas de família passadas entre gerações — feitos com paciência, fermentação lenta quando necessário, e muito carinho.</p>
+                    <a class="btn primary" href="../PAGINAS/catálogo.html">Veja nossos produtos</a>
+                </div>
+                <div class="about-images">
+                    <img src="../IMAGENS/padaria.jpg" alt="Interior da padaria" loading="lazy" decoding="async">
+                    <img src="../IMAGENS/padaria2.jpg" alt="Equipe e fornadas" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>© <strong>Padaria Forno Goiano</strong> — Sabor de casa</div>
+            <div class="contact">Telefone: (62) 993063870 · Rua Jatobá, Goiânia</div>
+        </div>
+    </footer>
+</body>
+</html>

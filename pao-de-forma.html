@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Checkout — Padaria Forno Goiano</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/checkout.css">
+    <link rel="icon" href="../IMAGENS/logotipo-padaria.png" type="image/png">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">Padaria Forno Goiano</div>
+            <nav class="nav">
+                <a href="../HTML/home.html" class="active">Início</a>
+                <a href="catálogo.html">Catálogo</a>
+                <a href="produto.html">Produtos</a>
+                <a href="../HTML/index.html">Entrar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="checkout container">
+            <h2>Seu Pedido</h2>
+            <p>Selecione os itens e informe as quantidades para enviar seu pedido.</p>
+
+            <form action="pedido.html" method="get" class="order-form">
+                <fieldset>
+                    <legend>Itens do Catálogo</legend>
+                    <table class="cart-table">
+                        <thead>
+                            <tr>
+                                <th>Produto</th>
+                                <th>Preço</th>
+                                <th>Quantidade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><label for="q_pastel">Pastel</label></td>
+                                <td>R$ 4,00</td>
+                                <td><input type="number" id="q_pastel" name="pastel" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_pao_frances">Pão Francês</label></td>
+                                <td>R$ 1,50</td>
+                                <td><input type="number" id="q_pao_frances" name="pao_frances" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_pao_doce">Pão Doce</label></td>
+                                <td>R$ 3,00</td>
+                                <td><input type="number" id="q_pao_doce" name="pao_doce" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_pao_de_forma">Pão de Forma</label></td>
+                                <td>R$ 6,00</td>
+                                <td><input type="number" id="q_pao_de_forma" name="pao_de_forma" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_kibe">Kibe</label></td>
+                                <td>R$ 3,20</td>
+                                <td><input type="number" id="q_kibe" name="kibe" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_disco_salgado">Disco Salgado</label></td>
+                                <td>R$ 3,20</td>
+                                <td><input type="number" id="q_disco_salgado" name="disco_salgado" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_croissant">Croissant</label></td>
+                                <td>R$ 4,50</td>
+                                <td><input type="number" id="q_croissant" name="croissant" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_coxinha">Coxinha</label></td>
+                                <td>R$ 3,50</td>
+                                <td><input type="number" id="q_coxinha" name="coxinha" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_bolo_milho">Bolo de Milho</label></td>
+                                <td>R$ 20,00</td>
+                                <td><input type="number" id="q_bolo_milho" name="bolo_milho" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_bolinho_queijo">Bolinho de Queijo</label></td>
+                                <td>R$ 2,50</td>
+                                <td><input type="number" id="q_bolinho_queijo" name="bolinho_queijo" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_americano_salgado">Americano Salgado</label></td>
+                                <td>R$ 3,80</td>
+                                <td><input type="number" id="q_americano_salgado" name="americano_salgado" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_pao_integral">Pão Integral</label></td>
+                                <td>R$ 7,00</td>
+                                <td><input type="number" id="q_pao_integral" name="pao_integral" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_bolo_maca">Bolo de Maçã</label></td>
+                                <td>R$ 22,00</td>
+                                <td><input type="number" id="q_bolo_maca" name="bolo_maca" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="q_bolo_chocolate">Bolo de Chocolate</label></td>
+                                <td>R$ 24,00</td>
+                                <td><input type="number" id="q_bolo_chocolate" name="bolo_chocolate" min="0" value="0" inputmode="numeric"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Dados para Entrega</legend>
+                    <div class="form-grid">
+                        <label>Nome completo
+                            <input type="text" name="nome" required>
+                        </label>
+                        <label>Telefone (WhatsApp)
+                            <input type="tel" name="telefone" required>
+                        </label>
+                        <label>Endereço
+                            <input type="text" name="endereco" required>
+                        </label>
+                        <label>Bairro
+                            <input type="text" name="bairro" required>
+                        </label>
+                        <label>Observações do pedido
+                            <textarea name="observacoes" rows="3" placeholder="Ex.: sem cebola, ponto da massa, etc."></textarea>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Pagamento</legend>
+                    <label><input type="radio" name="pagamento" value="dinheiro" required> Dinheiro</label>
+                    <label><input type="radio" name="pagamento" value="cartao"> Cartão</label>
+                    <label><input type="radio" name="pagamento" value="pix"> PIX</label>
+                </fieldset>
+
+                <div class="summary" style="justify-content:flex-end;">
+                    <button class="btn primary" type="submit">Enviar Pedido</button>
+                </div>
+            </form>
+
+            <p style="margin-top:8px;font-size:.9rem;">
+                Dica: caso prefira, você pode ligar/whats: <strong>62 993063870</strong>.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>© <strong>Padaria Forno Goiano</strong> — Sabor de casa</div>
+            <div class="contact">Telefone: 62 993063870 · Rua Jatobá, 7, Goiânia</div>
+        </div>
+    </footer>
+</body>
+</html>
